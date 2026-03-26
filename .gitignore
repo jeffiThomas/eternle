@@ -1,0 +1,52 @@
+## Root ignore (monorepo-style)
+## This repo has an Expo app in ./eternle
+
+# dependencies
+node_modules/
+eternle/node_modules/
+
+# Expo / Metro
+.expo/
+eternle/.expo/
+dist/
+eternle/dist/
+web-build/
+eternle/web-build/
+.metro-health-check*
+eternle/.metro-health-check*
+expo-env.d.ts
+eternle/expo-env.d.ts
+
+# logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# env files (don’t commit secrets)
+.env
+.env.*
+!.env.example
+eternle/.env
+eternle/.env.*
+!eternle/.env.example
+
+# native build outputs / keys
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# TypeScript build info
+*.tsbuildinfo
+
+# generated native folders
+eternle/ios/
+eternle/android/
+
